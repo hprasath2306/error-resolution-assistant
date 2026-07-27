@@ -58,7 +58,7 @@ export default function App() {
 
       <footer className="bg-white border-t border-slate-200 py-4">
         <div className="max-w-7xl mx-auto px-4 text-center text-sm text-slate-500">
-          Powered by Claude AI &bull; Built for enterprise error resolution
+          Powered by Google Gemini AI &bull; Built for enterprise error resolution
         </div>
       </footer>
     </div>

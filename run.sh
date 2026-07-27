@@ -107,13 +107,13 @@ setup_backend() {
     if [ ! -f ".env" ]; then
         if [ -f ".env.example" ]; then
             cp .env.example .env
-            log_warn "Created .env from .env.example — please add your ANTHROPIC_API_KEY"
+            log_warn "Created .env from .env.example — please add your GEMINI_API_KEY"
             echo ""
-            echo -e "${YELLOW}┌─────────────────────────────────────────────────────┐${NC}"
-            echo -e "${YELLOW}│  IMPORTANT: Edit backend/.env and add your API key  │${NC}"
-            echo -e "${YELLOW}│  ANTHROPIC_API_KEY=sk-ant-...                       │${NC}"
-            echo -e "${YELLOW}│  Get one at: https://console.anthropic.com          │${NC}"
-            echo -e "${YELLOW}└─────────────────────────────────────────────────────┘${NC}"
+            echo -e "${YELLOW}┌─────────────────────────────────────────────────────────┐${NC}"
+            echo -e "${YELLOW}│  IMPORTANT: Edit backend/.env and add your API key      │${NC}"
+            echo -e "${YELLOW}│  GEMINI_API_KEY=your_key_here                           │${NC}"
+            echo -e "${YELLOW}│  Get one free at: https://aistudio.google.com/apikey    │${NC}"
+            echo -e "${YELLOW}└─────────────────────────────────────────────────────────┘${NC}"
             echo ""
         fi
     fi

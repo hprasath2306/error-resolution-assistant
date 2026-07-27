@@ -64,8 +64,8 @@ if not exist ".env" (
         echo.
         echo ===================================================
         echo   IMPORTANT: Edit backend\.env and add your key
-        echo   ANTHROPIC_API_KEY=sk-ant-...
-        echo   Get one at: https://console.anthropic.com
+        echo   GEMINI_API_KEY=your_key_here
+        echo   Get free at: https://aistudio.google.com/apikey
         echo ===================================================
         echo.
     )
